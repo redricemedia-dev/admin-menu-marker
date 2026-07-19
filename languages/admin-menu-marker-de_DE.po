@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Admin Menu Marker 2.0.2\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Admin Menu Marker"
+msgstr "Admin-Menü Markierungen"
+
+msgid "Highlight the admin menu entries that you use most often. Every menu entry can have its own color and marker style."
+msgstr "Hebe die Admin-Menüpunkte hervor, die du besonders häufig verwendest. Jeder Menüpunkt kann eine eigene Farbe und Darstellungsart erhalten."
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Menu item"
+msgstr "Menüpunkt"
+
+msgid "Color"
+msgstr "Farbe"
+
+msgid "Marker style"
+msgstr "Darstellungsart"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Full background"
+msgstr "Voller Hintergrund"
+
+msgid "Colored border"
+msgstr "Farbiger Rand"
+
+msgid "Colored dot"
+msgstr "Farbiger Punkt"
+
+msgid "Save markers"
+msgstr "Markierungen speichern"
+
+msgid "Activate %s"
+msgstr "%s aktivieren"
+
+msgid "Color for %s"
+msgstr "Farbe für %s"
+
+msgid "Marker style for %s"
+msgstr "Darstellungsart für %s"
+
+msgid "Pin"
+msgstr "Anheften"
+
+msgid "Pin %s"
+msgstr "%s anheften"
+
+msgid "Favorites"
+msgstr "Favoriten"
+
+
+msgid "General features"
+msgstr "Allgemeine Funktionen"
+
+msgid "Enable admin menu search"
+msgstr "Admin-Menü-Suche aktivieren"
+
+msgid "Adds a compact search field above the left admin menu. The menu is filtered immediately while typing."
+msgstr "Fügt oberhalb des linken Admin-Menüs ein kompaktes Suchfeld hinzu. Das Menü wird bereits während der Eingabe gefiltert."
+
+msgid "Search menu…"
+msgstr "Menü durchsuchen…"
+
+msgid "Clear menu search"
+msgstr "Menüsuche leeren"
+
+msgid "Enable quick navigation with Ctrl + K"
+msgstr "Schnellnavigation mit Strg + K aktivieren"
+
+msgid "Opens a searchable command palette for the visible admin menu. Use the arrow keys and Enter to navigate."
+msgstr "Öffnet eine durchsuchbare Schnellnavigation für das sichtbare Admin-Menü. Mit den Pfeiltasten und Enter kannst du navigieren."
+
+msgid "Quick navigation"
+msgstr "Schnellnavigation"
+
+msgid "Search admin menu…"
+msgstr "Admin-Menü durchsuchen…"
+
+msgid "No matching menu item found."
+msgstr "Kein passender Menüpunkt gefunden."
+
+msgid "Enter to open · Arrow keys to select · Esc to close"
+msgstr "Enter zum Öffnen · Pfeiltasten zur Auswahl · Esc zum Schließen"
+
+msgid "Recently used"
+msgstr "Zuletzt verwendet"
+
+msgid "Show recently used menu items"
+msgstr "Zuletzt verwendete Menüpunkte anzeigen"
+
+msgid "Insufficient permissions."
+msgstr "Unzureichende Berechtigungen."
+
+msgid "Invalid menu item."
+msgstr "Ungültiger Menüpunkt."
+
+msgid "Invalid admin URL."
+msgstr "Ungültige Admin-URL."
+
+msgid "Frequently used"
+msgstr "Häufig verwendet"
+
+msgid "Shows up to five recently opened admin menu items for the current user."
+msgstr "Zeigt für den aktuellen Benutzer bis zu fünf zuletzt geöffnete Admin-Menüpunkte an."
+
+msgid "Show frequently used menu items"
+msgstr "Häufig verwendete Menüpunkte anzeigen"
+
+msgid "Counts menu openings locally per user and shows the five most frequently used entries."
+msgstr "Zählt Menüaufrufe lokal pro Benutzer und zeigt die fünf am häufigsten verwendeten Einträge an."
+
+msgid "Menu activity data"
+msgstr "Menüaktivitätsdaten"
+
+msgid "Reset the locally stored recent and usage history for your current WordPress user account."
+msgstr "Setzt die lokal gespeicherte Liste der zuletzt und häufig verwendeten Menüpunkte für dein aktuelles WordPress-Benutzerkonto zurück."
+
+msgid "Reset recently used"
+msgstr "„Zuletzt verwendet“ zurücksetzen"
+
+msgid "Reset frequently used"
+msgstr "„Häufig verwendet“ zurücksetzen"
+
+msgid "Reset all activity data"
+msgstr "Alle Aktivitätsdaten zurücksetzen"
+
+msgid "Reset all menu activity data for your user account?"
+msgstr "Alle Menüaktivitätsdaten für dein Benutzerkonto zurücksetzen?"
+
+msgid "Recently used menu data was reset."
+msgstr "Die Daten für „Zuletzt verwendet“ wurden zurückgesetzt."
+
+msgid "Frequently used menu data was reset."
+msgstr "Die Daten für „Häufig verwendet“ wurden zurückgesetzt."
+
+msgid "All menu activity data was reset."
+msgstr "Alle Menüaktivitätsdaten wurden zurückgesetzt."
+
+msgid "Icon"
+msgstr "Symbol"
+
+msgid "Use original icon"
+msgstr "Originalsymbol verwenden"
+
+msgid "Home"
+msgstr "Startseite"
+
+msgid "Posts"
+msgstr "Beiträge"
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Media"
+msgstr "Medien"
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "Users"
+msgstr "Benutzer"
+
+msgid "Tools"
+msgstr "Werkzeuge"
+
+msgid "Cart"
+msgstr "Warenkorb"
+
+msgid "Products"
+msgstr "Produkte"
+
+msgid "Store"
+msgstr "Shop"
+
+msgid "Chart"
+msgstr "Diagramm"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Tickets"
+msgstr "Tickets"
+
+msgid "Star"
+msgstr "Stern"
+
+msgid "Marker"
+msgstr "Markierung"
+
+msgid "Search"
+msgstr "Suche"
+
+msgid "Performance"
+msgstr "Leistung"
+
+msgid "Shield"
+msgstr "Schutzschild"
+
+msgid "Icon for %s"
+msgstr "Symbol für %s"
+
+msgid "Invalid reset request."
+msgstr "Ungültige Anfrage zum Zurücksetzen."
+
+msgid "Pinned"
+msgstr "Angeheftet"
+
+msgid "How pinning works"
+msgstr "So funktioniert das Anheften"
+
+msgid "Select the checkbox in the Pin column and save the settings. The menu item will then appear in a separate Pinned section at the top of the WordPress admin menu while remaining available in its original position."
+msgstr "Aktiviere das Kontrollkästchen in der Spalte „Anheften“ und speichere die Einstellungen. Der Menüpunkt erscheint anschließend in einem eigenen Bereich „Angeheftet“ oben im WordPress-Adminmenü und bleibt gleichzeitig an seiner ursprünglichen Position verfügbar."
+
+msgid "Show this item in the Pinned section at the top of the admin menu."
+msgstr "Diesen Menüpunkt im Bereich „Angeheftet“ oben im Adminmenü anzeigen."

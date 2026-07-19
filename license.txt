@@ -1,0 +1,4 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+This plugin is licensed under the GPL v2 or later.

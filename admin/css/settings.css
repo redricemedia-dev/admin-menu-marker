@@ -1,0 +1,133 @@
+.amm-wrap {
+	max-width: 1100px;
+}
+
+.amm-table {
+	margin-top: 20px;
+}
+
+.amm-table th,
+.amm-table td {
+	vertical-align: middle;
+}
+
+.amm-column-enabled,
+.amm-column-pinned {
+	width: 70px;
+}
+
+.amm-column-color {
+	width: 100px;
+}
+
+.amm-column-style {
+	width: 180px;
+}
+
+.amm-column-icon {
+	width: 190px;
+}
+
+.amm-menu-slug {
+	margin-top: 3px;
+	color: #646970;
+	font-family: monospace;
+	font-size: 12px;
+}
+
+.amm-color {
+	width: 52px;
+	height: 34px;
+	padding: 2px;
+	cursor: pointer;
+}
+
+.amm-style {
+	min-width: 155px;
+}
+
+.amm-preview {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	min-width: 150px;
+	min-height: 36px;
+	padding: 0 12px;
+	overflow: hidden;
+	background: #1d2327;
+	color: #f0f0f1;
+	font-weight: 600;
+	box-sizing: border-box;
+}
+
+.amm-preview.is-disabled {
+	opacity: .42;
+}
+
+.amm-preview-dot {
+	display: none;
+	width: 9px;
+	height: 9px;
+	margin-right: 7px;
+	border-radius: 50%;
+}
+
+.amm-preview[data-style="border"] {
+	box-shadow: inset 5px 0 0 var(--amm-color);
+}
+
+.amm-preview[data-style="dot"] .amm-preview-dot {
+	display: inline-block;
+	background: var(--amm-color);
+}
+
+@media screen and (max-width: 782px) {
+	.amm-table thead {
+		display: none;
+	}
+
+	.amm-table,
+	.amm-table tbody,
+	.amm-table tr,
+	.amm-table td {
+		display: block;
+		width: 100%;
+	}
+
+	.amm-table tr {
+		padding: 12px;
+		box-sizing: border-box;
+	}
+
+	.amm-table td {
+		padding: 7px 0;
+	}
+}
+
+.amm-general-settings {
+	margin: 20px 0;
+	padding: 16px 18px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+.amm-general-settings h2 {
+	margin-top: 0;
+}
+
+.amm-general-option {
+	display: block;
+	margin-top: 16px;
+}
+
+.amm-activity-tools{margin-top:24px;padding:18px 20px;background:#fff;border:1px solid #c3c4c7;border-left:4px solid #2271b1}.amm-activity-tools h2{margin-top:0}.amm-activity-tools form{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+.amm-icon {
+	min-width: 175px;
+}
+
+.amm-pin-help {
+	margin: 16px 0;
+}
+.amm-pin-help p {
+	margin: 8px 0;
+}
